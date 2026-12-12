@@ -11,7 +11,7 @@ PROJECT="${GCP_PROJECT_ID:?Set GCP_PROJECT_ID in .env}"
 echo "== Checks"
 gcloud auth print-access-token >/dev/null 2>&1 || { echo "Run: gcloud auth login"; exit 1; }
 [ "$(gcloud billing projects describe "$PROJECT" --format='value(billingEnabled)' 2>/dev/null)" = "True" ] \
-  || { echo "Billing is off for $PROJECT: Firebase console -> Upgrade -> Blaze (Cloud Run needs it)"; exit 1; }
+  || { echo "Billing is off for $PROJECT: link the Google Cloud Free Trial billing account to it (console.cloud.google.com/billing/linkedaccount)"; exit 1; }
 firebase projects:list >/dev/null 2>&1 || { echo "Run: firebase login"; exit 1; }
 
 echo "== Backend (Cloud Run)"

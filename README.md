@@ -52,6 +52,8 @@ The engine is **hazard-agnostic**. Floods are fully built. Earthquake, heatwave 
 
 Details, data contracts, solver formulation and API: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
+**Technical documentation** (overview, stack, architecture, setup, Google tech status): [docs/TECHNICAL_DOCUMENTATION.md](docs/TECHNICAL_DOCUMENTATION.md) · Submission checklist: [SUBMISSION.md](SUBMISSION.md)
+
 ## Google technologies
 
 | Technology | What it powers |
