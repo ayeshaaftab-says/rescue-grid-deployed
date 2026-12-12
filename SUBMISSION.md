@@ -1,0 +1,14 @@
+# Submission — RescueGrid by TheResque
+
+BuilderSpace Challenge 2026 · GDG on Campus IST × GDG Islamabad
+
+| # | Required item | Link or file | Status |
+|---|---|---|---|
+| 1 | Live deployment URL | _after deploy_ | ⏳ Missing |
+| 2 | GitHub repo with complete source | https://github.com/ayeshaaftab-says/rescue-grid-deployed | ✅ |
+| 3 | Google Stitch design | `docs/evidence/stitch.png` or project link (prompt: [docs/STITCH_PROMPT.md](docs/STITCH_PROMPT.md)) | ⏳ Missing |
+| 4 | Google AI Studio / Antigravity evidence | `docs/evidence/ai-studio-key.png`, `docs/evidence/ai-studio-prompt.png`, optional `docs/evidence/antigravity.png` | ⏳ Missing |
+| 5 | Demo video (2–3 min) | _video link_ (shot list: [docs/VIDEO_SHOT_LIST.md](docs/VIDEO_SHOT_LIST.md)) | ⏳ Missing |
+| 6 | LinkedIn announcement URL | _post URL_ (draft: [docs/LINKEDIN_POST.md](docs/LINKEDIN_POST.md)) | ⏳ Missing |
+| 7 | Technical documentation | [docs/TECHNICAL_DOCUMENTATION.md](docs/TECHNICAL_DOCUMENTATION.md) | ✅ Draft (live URLs to add) |
+| 8 | Team details and contributions | README → Team TheResque | ⏳ Missing |
