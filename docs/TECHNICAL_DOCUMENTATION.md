@@ -127,10 +127,9 @@ Optional integrations (Maps, Routes, Firestore, push, Earth Engine): [BLOCKERS.m
 
 | What | URL |
 |---|---|
-| Command dashboard | _after deploy_ |
-| Report page (phone) | _after deploy_ |
-| Crew page (phone) | _after deploy_ |
-| API health | _after deploy_ |
+| Command dashboard | https://rescuegrid-32c58.web.app/command/ |
+| Report page (phone) | https://rescuegrid-32c58.web.app/report/ |
+| Crew page (phone) | https://rescuegrid-32c58.web.app/team/?id=boat-2 |
 
 ## 10. Team TheResque
 

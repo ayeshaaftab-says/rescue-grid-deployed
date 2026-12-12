@@ -4,7 +4,7 @@
 
 RescueGrid is an AI command centre for disaster rescue. People report by photo or by a live Urdu/English voice call. Sentinel-1 radar confirms where the flood actually is. Google ADK agents parse, verify and rank every emergency. Google OR-Tools assigns boats and teams to routes and **re-plans live** as new reports arrive or teams move. Built for the GDG on Campus IST **BuilderSpace** hackathon, around the **Punjab river floods of late August–September 2025** (Sutlej / Ravi / Chenab plains).
 
-> **Live app:** add your deployed URLs here after running the deploy scripts (see [Deploy](#deploy)).
+> **Live app:** https://rescuegrid-32c58.web.app/command/ · **Report:** [/report](https://rescuegrid-32c58.web.app/report/) · **Rescue team phone view:** [/team?id=boat-2](https://rescuegrid-32c58.web.app/team/?id=boat-2) · **Submission:** [SUBMISSION.md](SUBMISSION.md)
 
 ![Command dashboard](docs/screenshots/command.png)
 
