@@ -134,4 +134,6 @@ Optional integrations (Maps, Routes, Firestore, push, Earth Engine): [BLOCKERS.m
 
 ## 10. Team TheResque
 
-_Names, roles and contributions to be added._
+**Credit:** RescueGrid was originally built by **Mohid Fida**, who handed the project to TheResque with permission. TheResque took it over for BuilderSpace 2026: they set it up and tested it, connected Gemini through a key created in Google AI Studio, designed the screens in Google Stitch, and prepared the deployment, documentation and submission.
+
+_Member names and roles to be added._
