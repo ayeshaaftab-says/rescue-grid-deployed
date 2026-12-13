@@ -11,4 +11,4 @@ BuilderSpace Challenge 2026 · GDG on Campus IST × GDG Islamabad
 | 5 | Demo video (2–3 min) | _video link_ (shot list: [docs/VIDEO_SHOT_LIST.md](docs/VIDEO_SHOT_LIST.md)) | ⏳ Missing |
 | 6 | LinkedIn announcement URL | _post URL_ (draft: [docs/LINKEDIN_POST.md](docs/LINKEDIN_POST.md)) | ⏳ Missing |
 | 7 | Technical documentation | [docs/TECHNICAL_DOCUMENTATION.md](docs/TECHNICAL_DOCUMENTATION.md) | ✅ |
-| 8 | Team details and contributions | README → Team TheResque (credits original author Mohid Fida) | 🟡 Member names and roles to add |
+| 8 | Team details and contributions | README → Team ResQforce (Ayesha Aftab, Javeria, Hareem) | 🟡 Member names and roles to add |
